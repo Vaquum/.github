@@ -1,0 +1,3 @@
+# drawn by source/figures.py and cut by source/data.py
+profile/figures/*.svg linguist-generated
+source/data/*.json linguist-generated

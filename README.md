@@ -1,41 +1,15 @@
-<h1 align="center">
-  <br>
-  <a href="https://github.com/Vaquum"><img src="https://github.com/Vaquum/Home/raw/main/assets/Logo.png" alt="Vaquum" width="150"></a>
-  <br>
-</h1>
+# Vaquum on GitHub
 
-<h3 align="center">New Repository Template</h3>
+The public page of [Vaquum](https://github.com/Vaquum), and the programs that compute its figures.
 
-<!-- Replace the title of the repository -->
+- [profile/README.md](profile/README.md) is the page.
+- [source/figures.py](source/figures.py) draws every figure for light and dark grounds. It checks what each figure claims and stops if a claim is false.
+- [source/data.py](source/data.py) cuts the recorded data the figures are drawn from. It takes only public files, and each is pinned by its SHA-256.
 
-<p align="center">
-  <a href="#description">Description</a> •
-  <a href="#owner">Owner</a> •
-  <a href="#integrations">Integrations</a> •
-  <a href="#docs">Docs</a>
-</p>
-<hr>
+```sh
+uv run source/figures.py
+```
 
-## Description
+`figures.py` needs [uv](https://docs.astral.sh/uv/), which fetches fontTools to turn the type into outlines. `data.py` needs Python 3 and nothing else, and only runs when the data changes.
 
-The template for creating new repositories.
-
-<!-- This section provides a high-level overview for the repo -->
-
-## Owner
-
-- [@mikkokotila](https://github.com/mikkokotila)
-
-<!-- This section lists the owners of the repo -->
-
-## Integrations
-
-- No integrations with other repos.
-
-<!-- This section must list as bulleted list how this repo depends or is integrated with other repos -->
-
-## Docs
-
-No documentations.
-
-<!-- This section must link to the docs which are in the root of the repository in /docs -->
+The look and the motion follow [vaquum.fi](https://vaquum.fi). The fonts are Archivo and IBM Plex Mono, under the SIL Open Font License.
